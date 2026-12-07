@@ -2,1179 +2,376 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sallieu Kamara | Digital Solutions & Community Impact</title>
-  <meta name="description" content="Sallieu Kamara is a digital professional helping people and organizations grow through web development, design, IT support, and community-focused digital solutions.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101c2c" />
+  <title>Sallieu Kamara | Digital Services &amp; IT Support</title>
+  <meta name="description" content="Practical digital services from Sallieu Kamara: websites, IT support, banner machine installation, graphic design, branding, and computer training in Sierra Leone." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy-950: #040d1d;
-      --navy-900: #071a32;
-      --navy-800: #0f2440;
-      --navy-700: #153a63;
-      --blue-500: #2d78ff;
-      --blue-400: #5aa2ff;
-      --gold-500: #f7c74b;
-      --gold-400: #ffd26a;
-      --white: #f3f8ff;
-      --text: #e7eefc;
-      --muted: #bdd0f7;
-      --panel: rgba(11, 22, 39, 0.8);
-      --panel-strong: rgba(15, 28, 48, 0.96);
-      --panel-light: rgba(255,255,255,0.04);
-      --line: rgba(255,255,255,0.09);
-      --shadow: 0 30px 70px rgba(1, 7, 18, 0.45);
-      --radius: 24px;
-      --radius-lg: 32px;
-      --max-width: 1180px;
+      color-scheme: light;
+      --ink: #132238;
+      --ink-soft: #41516a;
+      --muted: #65738a;
+      --paper: #f7f8fb;
+      --white: #fff;
+      --line: #e4e9f0;
+      --navy: #101c2c;
+      --navy-2: #172941;
+      --blue: #2867e8;
+      --blue-dark: #1d50bd;
+      --lime: #d7f36a;
+      --pale-blue: #edf3ff;
+      --shadow: 0 22px 60px rgba(20, 38, 63, .10);
+      --radius: 22px;
+      --max: 1160px;
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 96px; }
     body {
-      font-family: "Inter", sans-serif;
-      background:
-        radial-gradient(circle at top left, rgba(93, 162, 255, 0.2), transparent 28%),
-        radial-gradient(circle at bottom right, rgba(247, 199, 75, 0.14), transparent 32%),
-        linear-gradient(180deg, #031120 0%, #0a1b2d 22%, #071b2f 48%, #081521 100%);
-      color: var(--white);
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
       line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-      background-size: 48px 48px;
-      mask-image: radial-gradient(circle at center, black 30%, transparent 90%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    img { max-width: 100%; display: block; }
-    a { text-decoration: none; color: inherit; }
-    ul { list-style: none; }
-
-    .container {
-      width: min(var(--max-width), calc(100% - 32px));
-      margin: 0 auto;
-      position: relative;
-      z-index: 1;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(4, 13, 29, 0.72);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 82px;
-      gap: 24px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .brand-mark {
-      width: 48px;
-      height: 48px;
-      border-radius: 16px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      color: var(--navy-900);
-      font-weight: 900;
-      letter-spacing: 1px;
-      box-shadow: 0 12px 24px rgba(247, 199, 75, 0.28);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .brand-mark::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(255,255,255,0.45), transparent 50%);
-      transform: translateX(-25%);
-    }
-
-    .brand-text strong {
-      display: block;
-      font-size: 1rem;
-      letter-spacing: 0.02em;
-      font-weight: 800;
-    }
-
-    .brand-text span {
-      color: var(--muted);
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      transition: color 0.25s ease;
-      position: relative;
-    }
-
-    .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -10px;
-      width: 100%;
-      height: 2px;
-      background: linear-gradient(90deg, var(--gold-500), transparent);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.25s ease;
-    }
-
-    .nav-links a:hover { color: var(--white); }
-    .nav-links a:hover::after { transform: scaleX(1); }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 24px;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      color: var(--navy-900);
-      border-radius: 999px;
-      font-weight: 800;
-      box-shadow: 0 16px 30px rgba(247, 199, 75, 0.22);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .nav-cta:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 34px rgba(247, 199, 75, 0.28);
-    }
-
-    .hero {
-      padding: 90px 0 48px;
-      position: relative;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      align-items: center;
-      gap: 54px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--gold-500);
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 22px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      display: inline-block;
-      width: 32px;
-      height: 2px;
-      background: linear-gradient(90deg, var(--gold-500), transparent);
-      border-radius: 999px;
-    }
-
-    .hero-copy h1 {
-      font-size: clamp(2.8rem, 5vw, 5.6rem);
-      line-height: 0.98;
-      letter-spacing: -0.065em;
-      margin-bottom: 18px;
-      font-weight: 900;
-      max-width: 720px;
-    }
-
-    .highlight {
-      color: var(--gold-500);
-      text-shadow: 0 0 28px rgba(247, 199, 75, 0.3);
-    }
-
-    .lead {
-      max-width: 640px;
-      color: var(--muted);
-      font-size: 1.06rem;
-      margin-bottom: 28px;
-    }
-
-    .cta-row {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 30px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 54px;
-      padding: 0 28px;
-      border-radius: 14px;
-      font-weight: 800;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      color: var(--navy-900);
-      box-shadow: 0 16px 32px rgba(247, 199, 75, 0.2);
-    }
-
-    .btn-secondary {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--line);
-      color: var(--white);
-      backdrop-filter: blur(10px);
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,0.03);
-      font-size: 0.84rem;
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .meta-pill svg {
-      width: 16px;
-      height: 16px;
-      fill: var(--gold-500);
-    }
-
-    .hero-visual {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      animation: floatCard 5s ease-in-out infinite;
-    }
-
-    @keyframes floatCard {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-10px); }
-    }
-
-    .portrait-card {
-      position: relative;
-      width: min(100%, 520px);
-      background: linear-gradient(160deg, rgba(21, 58, 99, 0.8), rgba(247, 199, 75, 0.12));
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 32px;
-      padding: 18px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .portrait-card::before {
-      content: "";
-      position: absolute;
-      inset: -35% auto auto -25%;
-      width: 260px;
-      height: 260px;
-      background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 58%);
-      filter: blur(8px);
-    }
-
-    .portrait-card img {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      height: 660px;
-      object-fit: cover;
-      border-radius: 26px;
-      filter: saturate(0.96) contrast(1.08) brightness(0.96);
-    }
-
-    .badge {
-      position: absolute;
-      right: 22px;
-      bottom: 22px;
-      z-index: 2;
-      max-width: 240px;
-      background: rgba(5, 17, 31, 0.8);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 14px;
-      padding: 12px 14px;
-      color: var(--text);
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-weight: 700;
-      line-height: 1.5;
-    }
-
-    .signature-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 34px;
-    }
-
-    .signature-card {
-      background: rgba(11, 21, 35, 0.7);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 20px 18px;
-      box-shadow: 0 20px 35px rgba(3, 9, 18, 0.18);
-    }
-
-    .signature-card .value {
-      display: block;
-      font-size: clamp(1.5rem, 2vw, 2.2rem);
-      color: var(--gold-500);
-      font-weight: 900;
-      margin-bottom: 6px;
-    }
-
-    .signature-card .label {
-      color: var(--muted);
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-weight: 700;
-    }
-
-    .gallery-section {
-      padding: 60px 0;
-      position: relative;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .gallery-card {
-      position: relative;
-      background: linear-gradient(160deg, rgba(21, 58, 99, 0.8), rgba(247, 199, 75, 0.12));
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 28px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-      transition: transform 0.3s ease, border-color 0.3s ease;
-    }
-
-    .gallery-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(247, 199, 75, 0.3);
-    }
-
-    .gallery-card img {
-      width: 100%;
-      height: 480px;
-      object-fit: cover;
-      border-radius: 22px;
-      filter: saturate(0.96) contrast(1.08) brightness(0.96);
-    }
-
-    .gallery-caption {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: linear-gradient(to top, rgba(5, 17, 31, 0.95), transparent);
-      padding: 30px 16px 16px;
-      color: var(--text);
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .section {
-      padding: 108px 0;
-      position: relative;
-    }
-
-    .section.alt {
-      background: rgba(255,255,255,0.016);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-head {
-      max-width: 770px;
-      margin-bottom: 42px;
-    }
-
-    .section-kicker {
-      color: var(--gold-500);
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(2.1rem, 3vw, 3.3rem);
-      line-height: 1.1;
-      letter-spacing: -0.06em;
-      margin-bottom: 10px;
-    }
-
-    .section-head p {
-      color: var(--muted);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .panel {
-      background: rgba(9, 21, 38, 0.82);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 30px 28px;
-    }
-
-    .about-panel p {
-      color: var(--muted);
-      margin-bottom: 18px;
-      font-size: 1rem;
-    }
-
-    .quote-box {
-      padding: 26px 22px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, rgba(247,199,75,0.12), rgba(45,120,255,0.14));
-      border: 1px solid rgba(247,199,75,0.2);
-      margin-bottom: 22px;
-    }
-
-    .quote-box p {
-      color: var(--white);
-      font-size: 1.1rem;
-      line-height: 1.7;
-      font-weight: 600;
-    }
-
-    .mini-list {
-      display: grid;
-      gap: 12px;
-      margin-top: 16px;
-    }
-
-    .mini-list li {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: var(--text);
-      font-weight: 600;
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1px solid rgba(255,255,255,0.05);
-      background: rgba(255,255,255,0.02);
-    }
-
-    .mini-list li::before {
-      content: "";
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      box-shadow: 0 0 18px rgba(247,199,75,0.7);
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(140px, 1fr));
-      gap: 18px;
-      height: 100%;
-    }
-
-    .stat {
-      background: rgba(255,255,255,0.025);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 22px 14px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      min-height: 155px;
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-
-    .stat:hover {
-      transform: translateY(-4px);
-      border-color: rgba(247,199,75,0.35);
-    }
-
-    .stat strong {
-      display: block;
-      color: var(--gold-500);
-      font-size: clamp(1.5rem, 2vw, 2rem);
-      margin-bottom: 10px;
-    }
-
-    .stat span {
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .service-card {
-      position: relative;
-      background: rgba(8, 20, 34, 0.8);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      padding: 26px 22px 22px;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-      overflow: hidden;
-    }
-
-    .service-card::before {
-      content: "";
-      position: absolute;
-      inset: 0 auto auto 0;
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(90deg, rgba(247,199,75,0.8), transparent);
-    }
-
-    .service-card:hover {
-      transform: translateY(-8px);
-      border-color: rgba(247,199,75,0.4);
-      box-shadow: 0 22px 38px rgba(3, 10, 20, 0.28);
-    }
-
-    .icon-box {
-      width: 56px;
-      height: 56px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, rgba(247,199,75,0.18), rgba(45,120,255,0.18));
-      border: 1px solid rgba(247,199,75,0.25);
-      display: grid;
-      place-items: center;
-      margin-bottom: 18px;
-    }
-
-    .icon-box svg {
-      width: 22px;
-      height: 22px;
-      fill: var(--gold-500);
-    }
-
-    .service-card h3 {
-      margin-bottom: 10px;
-      font-size: 1.18rem;
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .impact-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .impact-card {
-      background: rgba(8, 20, 34, 0.82);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 24px 20px;
-      min-height: 180px;
-    }
-
-    .impact-card .big {
-      display: block;
-      color: var(--gold-500);
-      font-weight: 900;
-      font-size: clamp(2rem, 2.8vw, 2.8rem);
-      margin-bottom: 8px;
-      letter-spacing: -0.05em;
-    }
-
-    .impact-card .label {
-      color: var(--muted);
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      font-size: 0.72rem;
-    }
-
-    .impact-card p {
-      color: var(--muted);
-      margin-top: 12px;
-      font-size: 0.92rem;
-    }
-
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .step-card {
-      position: relative;
-      background: rgba(9, 21, 38, 0.8);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 24px 20px 20px;
-      overflow: hidden;
-    }
-
-    .step-number {
-      position: absolute;
-      top: 18px;
-      right: 18px;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      color: var(--navy-900);
-      font-size: 0.78rem;
-      font-weight: 900;
-    }
-
-    .step-card h4 {
-      margin-top: 26px;
-      margin-bottom: 10px;
-      font-size: 1.15rem;
-    }
-
-    .step-card p {
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .experience-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .exp-card {
-      background: rgba(8, 20, 34, 0.82);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 28px 22px;
-    }
-
-    .exp-card h3 {
-      font-size: 1.35rem;
-      margin-bottom: 8px;
-    }
-
-    .exp-meta {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: var(--gold-500);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      font-size: 0.72rem;
-    }
-
-    .exp-card ul {
-      display: grid;
-      gap: 12px;
-    }
-
-    .exp-card li {
-      position: relative;
-      padding-left: 18px;
-      color: var(--muted);
-    }
-
-    .exp-card li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 11px;
-      width: 8px;
-      height: 8px;
-      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
-      border-radius: 50%;
-    }
-
-    .cta-panel {
-      padding: 34px 30px;
-      background: linear-gradient(135deg, rgba(29,103,216,0.18), rgba(247,199,75,0.08));
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      box-shadow: var(--shadow);
-    }
-
-    .cta-panel h3 {
-      font-size: clamp(1.9rem, 3vw, 2.8rem);
-      letter-spacing: -0.05em;
-      margin-bottom: 8px;
-    }
-
-    .cta-panel p {
-      color: var(--muted);
-    }
-
-    .footer {
-      padding: 26px 0 50px;
-      color: var(--muted);
-      text-align: center;
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 980px) {
-      .hero-grid,
-      .about-grid,
-      .services-grid,
-      .impact-grid,
-      .process-grid,
-      .experience-grid,
-      .gallery-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-copy {
-        text-align: center;
-      }
-
-      .lead {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .cta-row,
-      .hero-meta {
-        justify-content: center;
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 760px) {
-      .nav {
-        flex-direction: column;
-        padding: 18px 0;
-      }
-
-      .nav-links {
-        justify-content: center;
-      }
-
-      .signature-strip,
-      .services-grid,
-      .impact-grid,
-      .process-grid,
-      .experience-grid,
-      .stats-grid,
-      .about-grid,
-      .gallery-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .portrait-card img {
-        height: 500px;
-      }
-
-      .gallery-card img {
-        height: 380px;
-      }
-
-      .cta-panel {
-        justify-content: center;
-        text-align: center;
-      }
+      -webkit-font-smoothing: antialiased;
+    }
+    body.nav-open { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .skip-link { position: fixed; top: 10px; left: 10px; z-index: 100; padding: 10px 14px; background: var(--white); color: var(--ink); transform: translateY(-160%); border-radius: 8px; }
+    .skip-link:focus { transform: translateY(0); }
+    :focus-visible { outline: 3px solid #8eaeff; outline-offset: 4px; }
+
+    .site-header { position: sticky; inset: 0 0 auto; z-index: 20; background: rgba(255,255,255,.94); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(228,233,240,.85); }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
+    .brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 14px; background: var(--navy); color: var(--lime); font-size: .85rem; font-weight: 800; letter-spacing: -.04em; }
+    .brand-copy strong { display: block; font-size: .92rem; line-height: 1.3; letter-spacing: -.03em; }
+    .brand-copy span { display: block; margin-top: 2px; color: var(--muted); font-size: .65rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 28px); margin: 0; padding: 0; list-style: none; }
+    .nav-links a { color: var(--ink-soft); font-size: .78rem; font-weight: 700; transition: color .2s ease; }
+    .nav-links a:hover, .nav-links a[aria-current="location"] { color: var(--blue); }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 20px; border: 1px solid transparent; border-radius: 12px; font-size: .82rem; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--blue); color: var(--white); box-shadow: 0 10px 24px rgba(40,103,232,.2); }
+    .button-primary:hover { background: var(--blue-dark); box-shadow: 0 14px 28px rgba(40,103,232,.26); }
+    .button-outline { border-color: var(--line); background: var(--white); color: var(--ink); }
+    .button-dark { background: var(--navy); color: var(--white); }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--ink); cursor: pointer; }
+    .menu-toggle svg { width: 21px; height: 21px; }
+
+    .hero { overflow: hidden; padding: 72px 0 64px; background: var(--navy); color: var(--white); position: relative; }
+    .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+    .hero::before { width: 480px; height: 480px; top: -290px; right: 3%; background: rgba(40,103,232,.24); filter: blur(2px); }
+    .hero::after { width: 350px; height: 350px; bottom: -270px; left: 37%; background: rgba(215,243,106,.10); }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: clamp(38px, 7vw, 88px); position: relative; z-index: 1; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px; color: var(--lime); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 24px; height: 2px; background: currentColor; }
+    h1, h2, h3, p { margin-top: 0; }
+    .hero h1 { max-width: 730px; margin-bottom: 22px; font-size: clamp(2.65rem, 5.3vw, 5.1rem); line-height: 1.04; letter-spacing: -.065em; }
+    .hero h1 span { color: var(--lime); }
+    .hero-copy > p { max-width: 610px; margin-bottom: 28px; color: #c4cfdf; font-size: clamp(.98rem, 1.5vw, 1.08rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+    .hero .button-outline { border-color: rgba(255,255,255,.22); background: rgba(255,255,255,.06); color: var(--white); }
+    .hero-note { display: flex; align-items: center; gap: 10px; color: #d6deea; font-size: .8rem; font-weight: 600; }
+    .status-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px rgba(215,243,106,.12); }
+    .hero-visual { position: relative; max-width: 460px; justify-self: end; width: 100%; }
+    .portrait-frame { padding: 12px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); border-radius: 30px; transform: rotate(2deg); box-shadow: 0 30px 70px rgba(0,0,0,.24); }
+    .portrait-frame img { width: 100%; height: clamp(360px, 46vw, 530px); object-fit: cover; object-position: center 35%; border-radius: 21px; }
+    .portrait-caption { position: absolute; left: -28px; bottom: 28px; max-width: 230px; padding: 15px 17px; background: var(--white); color: var(--ink); border-radius: 15px; box-shadow: var(--shadow); font-size: .72rem; font-weight: 700; line-height: 1.5; }
+    .portrait-caption span { display: block; color: var(--blue); margin-bottom: 4px; font-size: .63rem; letter-spacing: .08em; text-transform: uppercase; }
+    .proof-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 52px; position: relative; z-index: 1; }
+    .proof-item { padding: 18px 20px; border: 1px solid rgba(255,255,255,.13); border-radius: 16px; background: rgba(255,255,255,.045); }
+    .proof-item strong { display: block; margin-bottom: 3px; color: var(--lime); font-size: 1.4rem; letter-spacing: -.05em; }
+    .proof-item span { color: #c4cfdf; font-size: .71rem; font-weight: 700; }
+
+    .section { padding: 96px 0; }
+    .section-white { background: var(--white); }
+    .section-head { max-width: 710px; margin-bottom: 38px; }
+    .section-kicker { margin-bottom: 10px; color: var(--blue); font-size: .7rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .section-head h2 { margin-bottom: 12px; font-size: clamp(2rem, 3.8vw, 3.25rem); line-height: 1.12; letter-spacing: -.06em; }
+    .section-head p { margin-bottom: 0; color: var(--muted); font-size: .96rem; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; align-items: stretch; }
+    .about-copy, .about-aside { padding: clamp(24px, 4vw, 38px); border-radius: var(--radius); }
+    .about-copy { background: var(--white); border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .about-copy p { margin-bottom: 15px; color: var(--ink-soft); }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .about-aside { display: flex; flex-direction: column; justify-content: space-between; background: var(--pale-blue); }
+    .about-aside blockquote { margin: 0 0 28px; color: var(--ink); font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 800; line-height: 1.35; letter-spacing: -.045em; }
+    .about-aside blockquote::before { content: "“"; display: block; margin-bottom: 3px; color: var(--blue); font-size: 3rem; line-height: .8; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tags span { padding: 8px 11px; border: 1px solid rgba(40,103,232,.14); border-radius: 999px; background: rgba(255,255,255,.75); color: var(--ink-soft); font-size: .7rem; font-weight: 700; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .service-card { min-height: 245px; padding: 25px; border: 1px solid var(--line); border-radius: 19px; background: var(--white); transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    .service-card:hover { transform: translateY(-5px); border-color: #c8d7f4; box-shadow: var(--shadow); }
+    .service-icon { width: 46px; height: 46px; display: grid; place-items: center; margin-bottom: 20px; border-radius: 14px; background: var(--pale-blue); color: var(--blue); }
+    .service-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .service-card h3 { margin-bottom: 9px; font-size: 1.02rem; letter-spacing: -.025em; }
+    .service-card p { margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.75; }
+    .service-card.featured { background: var(--navy); border-color: var(--navy); color: var(--white); }
+    .service-card.featured .service-icon { background: rgba(215,243,106,.13); color: var(--lime); }
+    .service-card.featured p { color: #c4cfdf; }
+
+    .install-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 46px; align-items: start; }
+    .install-intro { position: sticky; top: 112px; }
+    .install-intro h2 { margin-bottom: 16px; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.13; letter-spacing: -.06em; }
+    .install-intro p { margin-bottom: 22px; color: var(--muted); }
+    .install-note { padding: 14px 16px; border-left: 3px solid var(--blue); border-radius: 0 10px 10px 0; background: var(--pale-blue); color: var(--ink-soft); font-size: .76rem; }
+    .steps { display: grid; gap: 12px; }
+    .step { display: grid; grid-template-columns: 45px 1fr; gap: 15px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+    .step-number { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; background: var(--navy); color: var(--lime); font-size: .78rem; font-weight: 800; }
+    .step h3 { margin: 1px 0 5px; font-size: .92rem; }
+    .step p { margin: 0; color: var(--muted); font-size: .78rem; }
+
+    .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .gallery-card { position: relative; min-height: 320px; overflow: hidden; border-radius: 20px; background: var(--navy); }
+    .gallery-card img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; transition: transform .45s ease; }
+    .gallery-card:hover img { transform: scale(1.04); }
+    .gallery-card::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(10,22,38,.85)); }
+    .gallery-caption { position: absolute; z-index: 1; left: 22px; right: 22px; bottom: 20px; color: var(--white); font-size: .86rem; font-weight: 700; }
+
+    .contact-section { padding: 0 0 90px; }
+    .contact-card { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: clamp(28px, 5vw, 54px); border-radius: 26px; background: var(--navy); color: var(--white); box-shadow: var(--shadow); }
+    .contact-card h2 { max-width: 620px; margin-bottom: 10px; font-size: clamp(1.9rem, 3.8vw, 3.2rem); line-height: 1.12; letter-spacing: -.06em; }
+    .contact-card p { max-width: 590px; margin: 0; color: #c4cfdf; font-size: .9rem; }
+    .contact-card .button { flex: 0 0 auto; background: var(--lime); color: var(--navy); }
+    .footer { padding: 24px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: .74rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .footer p { margin: 0; }
+    .footer a { color: var(--ink-soft); font-weight: 700; }
+    .footer a:hover { color: var(--blue); }
+
+    @media (max-width: 920px) {
+      .nav { gap: 14px; }
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: .72rem; }
+      .nav > .button { padding-inline: 14px; }
+      .hero-grid { grid-template-columns: 1.08fr .82fr; gap: 36px; }
+      .portrait-caption { left: -12px; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .install-layout { gap: 30px; }
+    }
+    @media (max-width: 720px) {
+      .container { width: min(var(--max), calc(100% - 36px)); }
+      .nav { min-height: 70px; }
+      .menu-toggle { display: grid; place-items: center; margin-left: auto; }
+      .nav > .button { display: none; }
+      .nav-links { display: none; position: fixed; inset: 70px 0 auto; max-height: calc(100dvh - 70px); overflow-y: auto; padding: 18px 22px 24px; align-items: stretch; flex-direction: column; gap: 0; background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 16px 30px rgba(20,38,63,.12); }
+      .nav-links.is-open { display: flex; }
+      .nav-links a { display: block; padding: 13px 4px; font-size: .9rem; border-bottom: 1px solid var(--line); }
+      .nav-links li:last-child a { border-bottom: 0; }
+      .hero { padding: 54px 0 40px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+      .hero-copy { text-align: center; }
+      .hero-copy .eyebrow { justify-content: center; }
+      .hero-copy > p { margin-inline: auto; }
+      .hero-actions { justify-content: center; }
+      .hero-note { justify-content: center; }
+      .hero-visual { justify-self: center; width: min(100%, 390px); }
+      .portrait-frame img { height: min(112vw, 470px); }
+      .portrait-caption { left: -8px; bottom: 20px; }
+      .proof-strip { margin-top: 38px; }
+      .section { padding: 72px 0; }
+      .about-grid, .install-layout { grid-template-columns: 1fr; }
+      .install-intro { position: static; }
+      .gallery-card, .gallery-card img { min-height: 270px; }
+      .contact-section { padding-bottom: 70px; }
+      .contact-card { align-items: flex-start; flex-direction: column; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 500px) {
+      .container { width: calc(100% - 30px); }
+      .brand-copy strong { font-size: .84rem; }
+      .hero h1 { font-size: clamp(2.45rem, 12vw, 3.5rem); }
+      .hero-actions { display: grid; grid-template-columns: 1fr; }
+      .hero-actions .button { width: 100%; }
+      .proof-strip { grid-template-columns: 1fr; gap: 9px; }
+      .proof-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 16px; }
+      .proof-item strong { margin: 0; font-size: 1.18rem; }
+      .proof-item span { text-align: right; }
+      .services-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 0; }
+      .section-head { margin-bottom: 28px; }
+      .gallery-card, .gallery-card img { min-height: 245px; }
+      .step { grid-template-columns: 38px 1fr; gap: 12px; padding: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav">
-      <div class="brand">
-        <div class="brand-mark">SK</div>
-        <div class="brand-text">
-          <strong>Sallieu Kamara</strong>
-          <span>Professional Portfolio</span>
-        </div>
-      </div>
-
+      <a class="brand" href="#home" aria-label="Sallieu Kamara home">
+        <span class="brand-mark" aria-hidden="true">SK</span>
+        <span class="brand-copy"><strong>Sallieu Kamara</strong><span>Digital services &amp; IT</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
       <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#process">Process</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#installation">Banner setup</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-
-      <a href="https://wa.me/23288877469" target="_blank" class="nav-cta">Hire Me</a>
+      <a class="button button-primary" href="https://wa.me/23288877469" target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">Professional Profile</div>
-          <h1>
-            Building digital <span class="highlight">clarity</span> for people, brands, and communities.
-          </h1>
-
-          <p class="lead">
-            I am a dedicated professional with expertise in web development, graphic design, IT support, and computer training. I help people and organizations build stronger digital systems, better communications, and sustainable growth.
-          </p>
-
-          <div class="cta-row">
-            <a href="https://wa.me/23288877469" target="_blank" class="btn btn-primary">Book a Consultation</a>
-            <a href="Sallieu Kamara_1787643984353.pdf" download class="btn btn-secondary">Download CV</a>
-          </div>
-
-          <div class="hero-meta">
-            <div class="meta-pill">
-              <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7zm0 9.5A2.5 2.5 0 1012 6a2.5 2.5 0 000 5.5z"/></svg>
-              Sierra Leone
-            </div>
-            <div class="meta-pill">
-              <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 00-2 2v13a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 15H5V9h14v10zm0-12H5V6h14v1z"/></svg>
-              Available for projects
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="portrait-card">
-            <img src="IMG-20260820-WA0017.jpg" alt="Sallieu Kamara portrait" />
-            <div class="badge">Sallieu at the launching of the National Panel of Youth with Disability in Sierra Leone</div>
-          </div>
-        </div>
-      </div>
-
+  <main id="main">
+    <section class="hero" id="home">
       <div class="container">
-        <div class="signature-strip">
-          <div class="signature-card">
-            <span class="value">8+</span>
-            <span class="label">Years of practical skill</span>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Digital support that gets things moving</div>
+            <h1>Practical tech. <span>Clear ideas.</span> Better outcomes.</h1>
+            <p>I’m Sallieu Kamara, a digital services professional helping people and organizations get online, solve everyday technology challenges, and bring their ideas to life—from websites and IT support to print production setup.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://wa.me/23288877469" target="_blank" rel="noopener noreferrer">Discuss a project <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="Sallieu Kamara_1787643984353.pdf" download>Download my CV <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-note"><span class="status-dot" aria-hidden="true"></span> Available for digital and technical projects · Sierra Leone</div>
           </div>
-          <div class="signature-card">
-            <span class="value">4</span>
-            <span class="label">Core service areas</span>
+          <div class="hero-visual">
+            <div class="portrait-frame"><img src="IMG-20260820-WA0017.jpg" alt="Sallieu Kamara at a community event" fetchpriority="high" /></div>
+            <div class="portrait-caption"><span>Community &amp; impact</span>At the launch of the National Panel of Youth with Disability in Sierra Leone</div>
           </div>
-          <div class="signature-card">
-            <span class="value">100%</span>
-            <span class="label">People-centered approach</span>
-          </div>
+        </div>
+        <div class="proof-strip" aria-label="Areas of experience">
+          <div class="proof-item"><strong>Web</strong><span>Digital presence &amp; websites</span></div>
+          <div class="proof-item"><strong>IT</strong><span>Setup, support &amp; training</span></div>
+          <div class="proof-item"><strong>Print</strong><span>Design to production readiness</span></div>
         </div>
       </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section class="gallery-section">
+    <section class="section section-white" id="about">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Gallery</div>
-          <h2>Professional moments and community engagement.</h2>
+          <div class="section-kicker">About me</div>
+          <h2>One reliable partner for your digital needs.</h2>
+          <p>Good technology should be useful, accessible, and built around the people who use it.</p>
         </div>
-        <div class="gallery-grid">
-          <div class="gallery-card">
-            <img src="IMG-20260820-WA0017.jpg" alt="Sallieu Kamara at the National Panel of Youth with Disability launch event" />
-            <div class="gallery-caption">National Panel of Youth with Disability Launch Event</div>
-          </div>
-          <div class="gallery-card">
-            <img src="IMG-20260926-WA0083.jpg" alt="Professional engagement and community impact" />
-            <div class="gallery-caption">Community Engagement & Professional Development</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">About Me</div>
-          <h2>Strategic thinking, technology, and community impact in one path.</h2>
-        </div>
-
         <div class="about-grid">
-          <div class="panel about-panel">
-            <div class="quote-box">
-              <p>"I believe the strongest solutions are not just technical — they are human, practical, and designed to move people forward."</p>
-            </div>
-
-            <p>
-              I am a motivated and results-oriented professional with a strong foundation in computer training, digital systems, and information technology. My work combines practical technical knowledge with a genuine commitment to helping people succeed.
-            </p>
-            <p>
-              Beyond technical service, I am deeply committed to advocacy and social development. I actively support initiatives that promote education, inclusion, and awareness around critical community challenges.
-            </p>
-            <p>
-              I bring together technical competence, leadership, communication, and a strong service mindset to deliver solutions that are practical, effective, and sustainable.
-            </p>
+          <div class="about-copy">
+            <p>I’m a motivated digital and IT professional with practical experience across web development, computer training, technical support, and creative services. I work with individuals, businesses, and community organizations to make technology easier to use and more effective.</p>
+            <p>My work goes beyond graphics and branding. I can help you establish a web presence, troubleshoot everyday IT issues, prepare a print workflow, learn essential computer skills, and make better use of digital tools.</p>
+            <p>I also care deeply about inclusion, education, and community development—and bring that people-first mindset to every project.</p>
           </div>
-
-          <div class="panel">
-            <div class="stats-grid">
-              <div class="stat">
-                <strong>IT</strong>
-                <span>Technical Support</span>
-              </div>
-              <div class="stat">
-                <strong>Web</strong>
-                <span>Development</span>
-              </div>
-              <div class="stat">
-                <strong>Design</strong>
-                <span>Graphics</span>
-              </div>
-              <div class="stat">
-                <strong>Training</strong>
-                <span>Computer Skills</span>
-              </div>
-              <div class="stat">
-                <strong>Advocacy</strong>
-                <span>Community Impact</span>
-              </div>
-              <div class="stat">
-                <strong>Digital</strong>
-                <span>Solutions</span>
-              </div>
-            </div>
-
-            <ul class="mini-list">
-              <li>Responsive digital systems</li>
-              <li>Clear communication & support</li>
-              <li>Service that fits real-world needs</li>
-            </ul>
-          </div>
+          <aside class="about-aside">
+            <blockquote>Technology should open doors—not make the work harder.</blockquote>
+            <div class="skill-tags" aria-label="Areas of expertise"><span>Web development</span><span>IT support</span><span>Digital services</span><span>Computer training</span><span>Print setup</span><span>Graphic design</span></div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section id="services" class="section alt">
+    <section class="section" id="services">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Core Services</div>
-          <h2>Professional support tailored to digital growth and stronger visibility.</h2>
+          <div class="section-kicker">What I can help with</div>
+          <h2>Digital services for the real work you do.</h2>
+          <p>From getting your first website online to keeping your equipment working, support is tailored to your goals and setup.</p>
         </div>
-
         <div class="services-grid">
           <article class="service-card">
-            <div class="icon-box">
-              <svg viewBox="0 0 24 24"><path d="M3 5.5A2.5 2.5 0 015.5 3h13A2.5 2.5 0 0121 5.5v13a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 18.5v-13zm3 2.5h12v2H6V8zm0 4h8v2H6v-2zm0 4h12v2H6v-2z"/></svg>
-            </div>
-            <h3>Web Development</h3>
-            <p>Modern, responsive websites designed to elevate your online presence and support long-term growth.</p>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M3 8h18"/></svg></div>
+            <h3>Website &amp; web presence</h3><p>Responsive websites and landing pages that explain what you do, build trust, and make it easy for people to reach you.</p>
           </article>
-
-          <article class="service-card">
-            <div class="icon-box">
-              <svg viewBox="0 0 24 24"><path d="M18 2h-3a2 2 0 00-2 2v2H8a2 2 0 00-2 2v8a2 2 0 002 2h5v2a2 2 0 002 2h3a2 2 0 002-2V4a2 2 0 00-2-2zm-1 4h-3V4h3v2zm-9 4h7v2H8v-2zm0 4h9v2H8v-2z"/></svg>
-            </div>
-            <h3>Graphic Design</h3>
-            <p>Branding, flyers, posters, and digital graphics designed to make your message memorable and effective.</p>
+          <article class="service-card featured">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 17v3m8-3v3M7 10h10M7 13h6"/><path d="M7 4h10"/></svg></div>
+            <h3>Banner machine installation</h3><p>Practical setup support for wide-format printing equipment, including compatible drivers, software, connection checks, calibration, and a test print.</p>
           </article>
-
           <article class="service-card">
-            <div class="icon-box">
-              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm1 15h-2v-2h2zm0-4h-2V7h2z"/></svg>
-            </div>
-            <h3>IT Support</h3>
-            <p>Reliable technical help for systems, troubleshooting, and day-to-day operations that keep work moving.</p>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/><circle cx="12" cy="12" r="8"/></svg></div>
+            <h3>IT support &amp; troubleshooting</h3><p>Help with computer setup, common software and connectivity issues, device configuration, and practical technology questions.</p>
           </article>
-
           <article class="service-card">
-            <div class="icon-box">
-              <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v10a2 2 0 002 2h3l-1 4h2l1-4h4l1 4h2l-1-4h3a2 2 0 002-2V5a2 2 0 00-2-2zm0 12H5V5h14z"/></svg>
-            </div>
-            <h3>Computer Training</h3>
-            <p>Hands-on digital literacy and computer skills training that helps people learn with confidence.</p>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 16l10-10 3 3L9 19H6zM14 8l3 3"/><path d="M5 4h5M5 7h3"/></svg></div>
+            <h3>Graphic design &amp; branding</h3><p>Clear visual materials for your business or organization, from promotional graphics and layouts to consistent brand assets.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h4v6H7zM14 9h3M14 12h3M14 15h3"/></svg></div>
+            <h3>Computer training</h3><p>Patient, practical guidance to build confidence with computer basics, productivity tools, and everyday digital tasks.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4"/><path d="m8 10 2.5 2.5L16 7"/></svg></div>
+            <h3>Digital tools &amp; workflow</h3><p>Advice and hands-on help choosing, configuring, and using digital tools to make day-to-day work simpler.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-white" id="installation">
+      <div class="container install-layout">
+        <div class="install-intro">
+          <div class="section-kicker">Wide-format printing</div>
+          <h2>Need help installing a banner machine?</h2>
+          <p>I can help you plan and set up a compatible banner printer so you can move from equipment delivery to a reliable first test print—with clear guidance along the way.</p>
+          <div class="install-note"><strong>Before booking:</strong> share the machine make and model, computer operating system, and your workspace details. Driver and software availability depends on the equipment manufacturer and model.</div>
+          <p style="margin-top:20px"><a class="button button-primary" href="https://wa.me/23288877469?text=Hi%20Sallieu%2C%20I%20need%20help%20with%20banner%20machine%20installation." target="_blank" rel="noopener noreferrer">Ask about installation <span aria-hidden="true">↗</span></a></p>
+        </div>
+        <div class="steps" aria-label="Banner machine setup process">
+          <article class="step"><span class="step-number">01</span><div><h3>Check your equipment &amp; space</h3><p>Confirm the printer model, computer requirements, available power, ventilation, working room, and how the machine will connect.</p></div></article>
+          <article class="step"><span class="step-number">02</span><div><h3>Install compatible software</h3><p>Set up the appropriate manufacturer-provided drivers and printing software on a compatible computer, subject to availability.</p></div></article>
+          <article class="step"><span class="step-number">03</span><div><h3>Connect &amp; configure</h3><p>Check USB or network communication, review basic media and print settings, and confirm the equipment is recognized correctly.</p></div></article>
+          <article class="step"><span class="step-number">04</span><div><h3>Test, calibrate &amp; learn</h3><p>Run a test print, check alignment and output, make suitable basic adjustments, and walk through everyday startup and care.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Impact</div>
-          <h2>Work that blends professional excellence with meaningful community value.</h2>
+          <div class="section-kicker">People, projects &amp; community</div>
+          <h2>Technology is most powerful when it brings people together.</h2>
+          <p>A few moments from my professional and community engagement.</p>
         </div>
-
-        <div class="impact-grid">
-          <div class="impact-card">
-            <span class="big">200+</span>
-            <span class="label">Lives impacted through training and support</span>
-            <p>Direct engagement in education and digital literacy initiatives across Sierra Leone.</p>
-          </div>
-          <div class="impact-card">
-            <span class="big">30+</span>
-            <span class="label">Organizations & individuals supported</span>
-            <p>Providing comprehensive web, design, and IT solutions to strengthen digital presence.</p>
-          </div>
-          <div class="impact-card">
-            <span class="big">8+</span>
-            <span class="label">Years in service</span>
-            <p>Consistent dedication to professional excellence and community-centered digital innovation.</p>
-          </div>
-          <div class="impact-card">
-            <span class="big">4</span>
-            <span class="label">Core competency areas</span>
-            <p>Web development, design, IT support, and computer training all in one professional.</p>
-          </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card"><img src="IMG-20260820-WA0017.jpg" alt="Sallieu Kamara at the National Panel of Youth with Disability launch event" loading="lazy" /><figcaption class="gallery-caption">National Panel of Youth with Disability launch event</figcaption></figure>
+          <figure class="gallery-card"><img src="IMG-20260926-WA0083.jpg" alt="Sallieu Kamara during professional and community engagement" loading="lazy" /><figcaption class="gallery-caption">Community engagement &amp; professional development</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="section alt">
+    <section class="contact-section" id="contact">
       <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">My Process</div>
-          <h2>How I approach every project with clarity and purpose.</h2>
-        </div>
-
-        <div class="process-grid">
-          <div class="step-card">
-            <span class="step-number">1</span>
-            <h4>Listen & Learn</h4>
-            <p>I start by understanding your goals, challenges, and vision for growth. Clear communication is the foundation.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-number">2</span>
-            <h4>Design & Plan</h4>
-            <p>Strategic planning ensures every solution is practical, achievable, and aligned with your needs and timeline.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-number">3</span>
-            <h4>Build & Execute</h4>
-            <p>Quality execution with attention to detail. I deliver solutions that are robust, user-friendly, and effective.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-number">4</span>
-            <h4>Support & Grow</h4>
-            <p>Ongoing support and training ensure you can maximize your new systems and continue growing confidently.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Experience</div>
-          <h2>Professional journey and key achievements.</h2>
-        </div>
-
-        <div class="experience-grid">
-          <div class="exp-card">
-            <h3>Digital Professional</h3>
-            <span class="exp-meta">2016 - Present</span>
-            <ul>
-              <li>Web development and digital design for businesses and nonprofits</li>
-              <li>IT support and technical training for organizations and individuals</li>
-              <li>Advocacy work around inclusion, education, and community development</li>
-              <li>Leadership in digital transformation initiatives in Sierra Leone</li>
-            </ul>
-          </div>
-          <div class="exp-card">
-            <h3>Key Initiatives & Leadership</h3>
-            <span class="exp-meta">Ongoing</span>
-            <ul>
-              <li>Support for Youth with Disability empowerment programs</li>
-              <li>Digital literacy training for underserved communities</li>
-              <li>Mentoring emerging tech professionals and entrepreneurs</li>
-              <li>Advocacy for accessible and inclusive digital services</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section alt">
-      <div class="container">
-        <div class="cta-panel">
-          <div>
-            <h3>Ready to build something great?</h3>
-            <p>Let's connect and discuss how I can help bring your vision to life.</p>
-          </div>
-          <a href="https://wa.me/23288877469" target="_blank" class="btn btn-primary">Get in Touch</a>
+        <div class="contact-card">
+          <div><div class="section-kicker" style="color:var(--lime)">Let’s make it work</div><h2>Have a digital project or a tech challenge?</h2><p>Tell me what you’re trying to do. We can talk through the right next step for your website, equipment, training, or digital workflow.</p></div>
+          <a class="button" href="https://wa.me/23288877469" target="_blank" rel="noopener noreferrer">Message me on WhatsApp <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Sallieu Kamara. All rights reserved. | <a href="https://wa.me/23288877469" target="_blank" style="color: var(--gold-500);">Contact via WhatsApp</a></p>
-    </div>
-  </footer>
+  <footer class="footer"><div class="container footer-inner"><p>© <span id="year">2026</span> Sallieu Kamara. Digital services &amp; IT support.</p><a href="#home">Back to top ↑</a></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#primary-navigation');
+    const closeMenu = () => {
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+      navigation.classList.remove('is-open');
+      document.body.classList.remove('nav-open');
+    };
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+      navigation.classList.toggle('is-open', !isOpen);
+      document.body.classList.toggle('nav-open', !isOpen);
+    });
+    navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenu(); });
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
